@@ -1,0 +1,19 @@
+[project]
+name = "python-lists-loops-programming-exercises"
+version = "1.0.0"
+description = "Learn Python Loops and lists Interactively: auto-graded LearnPack exercises."
+# Python 3.14 on purpose: not the newest release, but one that every library
+# and tool used here already supports. Bump it when the course is next reviewed.
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+# Tools LearnPack uses to grade the exercises. `uv sync` installs them.
+dev = [
+    "mock>=5.2.0",
+    "pytest>=9.2.0",
+    "pytest-testdox>=3.1.0",
+]
+
+[tool.uv]
+package = false

@@ -6,6 +6,9 @@
 !.gitpod.Dockerfile
 !bc.json
 !learn.json
+!pyproject.toml
+!uv.lock
+!.python-version
 !README.md
 !.vscode
 
